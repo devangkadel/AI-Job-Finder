@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI Job Finder</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="top">
+    <div class="wrap top-inner">
+      <h1>AI Job Finder</h1>
+      <div class="status" id="status" title="Backend / Ollama status"><span class="dot"></span><span id="statusText">checking…</span></div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="panel" aria-labelledby="findTitle">
+      <h2 id="findTitle" class="sr-only">Find jobs</h2>
+      <div class="grid2">
+        <div>
+          <label class="label">1 · Upload your resume</label>
+          <div id="drop" class="drop" tabindex="0" role="button" aria-label="Upload resume">
+            <input id="file" type="file" accept=".pdf,.docx,.txt,.md" hidden>
+            <div class="drop-icon">⬆</div>
+            <div id="dropText"><strong>Drag &amp; drop</strong> or click to choose<br><small>PDF, DOCX or TXT · max 5 MB</small></div>
+          </div>
+          <div id="profile" class="profile" hidden></div>
+        </div>
+
+        <form id="searchForm" class="search" autocomplete="off">
+          <label class="label" for="q">2 · Search by keywords, job title, company…</label>
+          <input id="q" type="text" maxlength="200" placeholder="e.g. python, fastapi, machine learning engineer">
+          <div class="row">
+            <input id="loc" type="text" maxlength="80" placeholder="Location (optional)">
+            <label class="check"><input id="remote" type="checkbox"> Remote only</label>
+          </div>
+          <div class="row">
+            <button id="searchBtn" class="btn primary" type="submit">Find jobs</button>
+            <button id="clearBtn" class="btn" type="button">Reset</button>
+          </div>
+          <p class="hint">Use a resume, keywords, or both. With a resume, jobs are ranked by ATS match score.</p>
+        </form>
+      </div>
+    </section>
+
+    <div id="alerts" aria-live="polite"></div>
+
+    <section id="resultsSection" hidden>
+      <div class="toolbar">
+        <div id="summary" class="summary"></div>
+        <div class="controls">
+          <label>Sort
+            <select id="sort">
+              <option value="score">Best match</option>
+              <option value="date_desc">Date posted: newest</option>
+              <option value="date_asc">Date posted: oldest</option>
+            </select>
+          </label>
+          <label>Per page
+            <select id="pageSize"><option>10</option><option>20</option><option>50</option></select>
+          </label>
+          <label class="check"><input id="savedOnly" type="checkbox"> Saved only (<span id="savedCount">0</span>)</label>
+          <button id="csvBtn" class="btn small" type="button">Export CSV</button>
+        </div>
+      </div>
+      <div id="list" class="list"></div>
+      <nav id="pager" class="pager" aria-label="Pagination"></nav>
+    </section>
+
+    <div id="empty" class="empty" hidden>No jobs matched. Try broader keywords or remove filters.</div>
+    <div id="loading" class="loading" hidden><div class="spinner"></div><span id="loadingText">Working…</span></div>
+  </main>
+
+  <footer class="wrap foot">Matching is advisory. Resume text is processed in memory and never stored.</footer>
+  <script src="app.js"></script>
+</body>
+</html>

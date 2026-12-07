@@ -1,0 +1,1132 @@
+[
+  {
+    "id": "local-001",
+    "title": "Backend Engineer",
+    "company": "Foundry9",
+    "location": "Berlin, Germany",
+    "remote": false,
+    "employment_type": "Full-time",
+    "date_posted": "2026-11-04",
+    "description": "Foundry9 is hiring a Backend Engineer. You will design, build and operate production systems with postgresql, fastapi, rest, python, aws and docker. We value clear communication, ownership and pragmatic engineering. Collaborate with product, design and data teams in an agile environment.",
+    "skills": [
+      "postgresql",
+      "fastapi",
+      "rest",
+      "python",
+      "aws",
+      "docker"
+    ],
+    "url": "https://example.com/jobs/local-001",
+    "source": "local"
+  },
+  {
+    "id": "local-002",
+    "title": "Backend Engineer",
+    "company": "BlueOrbit",
+    "location": "London, UK",
+    "remote": false,
+    "employment_type": "Part-time",
+    "date_posted": "2026-10-17",
+    "description": "BlueOrbit is hiring a Backend Engineer. You will design, build and operate production systems with fastapi, rest, python and postgresql. We value clear communication, ownership and pragmatic engineering. Collaborate with product, design and data teams in an agile environment.",
+    "skills": [
+      "fastapi",
+      "rest",
+      "python",
+      "postgresql"
+    ],
+    "url": "https://example.com/jobs/local-002",
+    "source": "local"
+  },
+  {
+    "id": "local-003",
+    "title": "Backend Engineer",
+    "company": "Pixel & Pine",
+    "location": "Remote - Europe",
+    "remote": true,
+    "employment_type": "Full-time",
+    "date_posted": "2026-11-14",
+    "description": "Pixel & Pine is hiring a Backend Engineer. You will design, build and operate production systems with rest, postgresql, python, docker and fastapi. We value clear communication, ownership and pragmatic engineering. Collaborate with product, design and data teams in an agile environment.",
+    "skills": [
+      "rest",
+      "postgresql",
+      "python",
+      "docker",
+      "fastapi"
+    ],
+    "url": "https://example.com/jobs/local-003",
+    "source": "local"
+  },
+  {
+    "id": "local-004",
+    "title": "Senior Python Developer",
+    "company": "Pixel & Pine",
+    "location": "Bengaluru, India",
+    "remote": false,
+    "employment_type": "Full-time",
+    "date_posted": "2026-10-24",
+    "description": "Pixel & Pine is hiring a Senior Python Developer. You will design, build and operate production systems with python, redis, ci/cd and django. We value clear communication, ownership and pragmatic engineering. Collaborate with product, design and data teams in an agile environment.",
+    "skills": [
+      "python",
+      "redis",
+      "ci/cd",
+      "django"
+    ],
+    "url": "https://example.com/jobs/local-004",
+    "source": "local"
+  },
+  {
+    "id": "local-005",
+    "title": "Senior Python Developer",
+    "company": "Foundry9",
+    "location": "London, UK",
+    "remote": false,
+    "employment_type": "Full-time",
+    "date_posted": "2026-11-19",
+    "description": "Foundry9 is hiring a Senior Python Developer. You will design, build and operate production systems with python, redis, ci/cd, postgresql, django and docker. We value clear communication, ownership and pragmatic engineering. Collaborate with product, design and data teams in an agile environment.",
+    "skills": [
+      "python",
+      "redis",
+      "ci/cd",
+      "postgresql",
+      "django",
+      "docker"
+    ],
+    "url": "https://example.com/jobs/local-005",
+    "source": "local"
+  },
+  {
+    "id": "local-006",
+    "title": "Senior Python Developer",
+    "company": "Vertex Dynamics",
+    "location": "London, UK",
+    "remote": false,
+    "employment_type": "Full-time",
+    "date_posted": "2026-10-22",
+    "description": "Vertex Dynamics is hiring a Senior Python Developer. You will design, build and operate production systems with python, django, ci/cd, docker and postgresql. We value clear communication, ownership and pragmatic engineering. Collaborate with product, design and data teams in an agile environment.",
+    "skills": [
+      "python",
+      "django",
+      "ci/cd",
+      "docker",
+      "postgresql"
+    ],
+    "url": "https://example.com/jobs/local-006",
+    "source": "local"
+  },
+  {
+    "id": "local-007",
+    "title": "Senior Machine Learning Engineer",
+    "company": "Nimbus AI",
+    "location": "Pune, India",
+    "remote": false,
+    "employment_type": "Full-time",
+    "date_posted": "2026-10-16",
+    "description": "Nimbus AI is hiring a Senior Machine Learning Engineer. You will design, build and operate production systems with pytorch, machine learning, python, docker and mlops. We value clear communication, ownership and pragmatic engineering. Collaborate with product, design and data teams in an agile environment.",
+    "skills": [
+      "pytorch",
+      "machine learning",
+      "python",
+      "docker",
+      "mlops"
+    ],
+    "url": "https://example.com/jobs/local-007",
+    "source": "local"
+  },
+  {
+    "id": "local-008",
+    "title": "Lead Machine Learning Engineer",
+    "company": "Northwind Labs",
+    "location": "Pune, India",
+    "remote": false,
+    "employment_type": "Full-time",
+    "date_posted": "2026-11-17",
+    "description": "Northwind Labs is hiring a Lead Machine Learning Engineer. You will design, build and operate production systems with machine learning, docker, pytorch, aws and mlops. We value clear communication, ownership and pragmatic engineering. Collaborate with product, design and data teams in an agile environment.",
+    "skills": [
+      "machine learning",
+      "docker",
+      "pytorch",
+      "aws",
+      "mlops"
+    ],
+    "url": "https://example.com/jobs/local-008",
+    "source": "local"
+  },
+  {
+    "id": "local-009",
+    "title": "Lead Machine Learning Engineer",
+    "company": "Lumen Analytics",
+    "location": "Remote - Worldwide",
+    "remote": true,
+    "employment_type": "Contract",
+    "date_posted": "2026-10-06",
+    "description": "Lumen Analytics is hiring a Lead Machine Learning Engineer. You will design, build and operate production systems with python, pytorch, machine learning, aws and docker. We value clear communication, ownership and pragmatic engineering. Collaborate with product, design and data teams in an agile environment.",
+    "skills": [
+      "python",
+      "pytorch",
+      "machine learning",
+      "aws",
+      "docker"
+    ],
+    "url": "https://example.com/jobs/local-009",
+    "source": "local"
+  },
+  {
+    "id": "local-010",
+    "title": "Senior Data Engineer",
+    "company": "Foundry9",
+    "location": "Pune, India",
+    "remote": false,
+    "employment_type": "Part-time",
+    "date_posted": "2026-11-04",
+    "description": "Foundry9 is hiring a Senior Data Engineer. You will design, build and operate production systems with sql, snowflake, spark and airflow. We value clear communication, ownership and pragmatic engineering. Collaborate with product, design and data teams in an agile environment.",
+    "skills": [
+      "sql",
+      "snowflake",
+      "spark",
+      "airflow"
+    ],
+    "url": "https://example.com/jobs/local-010",
+    "source": "local"
+  },
+  {
+    "id": "local-011",
+    "title": "Senior Data Engineer",
+    "company": "Northwind Labs",
+    "location": "Remote - Europe",
+    "remote": true,
+    "employment_type": "Full-time",
+    "date_posted": null,
+    "description": "Northwind Labs is hiring a Senior Data Engineer. You will design, build and operate production systems with sql, snowflake, airflow and python. We value clear communication, ownership and pragmatic engineering. Collaborate with product, design and data teams in an agile environment.",
+    "skills": [
+      "sql",
+      "snowflake",
+      "airflow",
+      "python"
+    ],
+    "url": "https://example.com/jobs/local-011",
+    "source": "local"
+  },
+  {
+    "id": "local-012",
+    "title": "Data Engineer",
+    "company": "Nimbus AI",
+    "location": "Pune, India",
+    "remote": false,
+    "employment_type": "Part-time",
+    "date_posted": "2026-11-15",
+    "description": "Nimbus AI is hiring a Data Engineer. You will design, build and operate production systems with airflow, snowflake, python, sql, spark and etl. We value clear communication, ownership and pragmatic engineering. Collaborate with product, design and data teams in an agile environment.",
+    "skills": [
+      "airflow",
+      "snowflake",
+      "python",
+      "sql",
+      "spark",
+      "etl"
+    ],
+    "url": "https://example.com/jobs/local-012",
+    "source": "local"
+  },
+  {
+    "id": "local-013",
+    "title": "Data Scientist",
+    "company": "Helix Systems",
+    "location": "London, UK",
+    "remote": false,
+    "employment_type": "Full-time",
+    "date_posted": "2026-11-02",
+    "description": "Helix Systems is hiring a Data Scientist. You will design, build and operate production systems with sql, scikit-learn, machine learning, python, pandas and statistics. We value clear communication, ownership and pragmatic engineering. Collaborate with product, design and data teams in an agile environment.",
+    "skills": [
+      "sql",
+      "scikit-learn",
+      "machine learning",
+      "python",
+      "pandas",
+      "statistics"
+    ],
+    "url": "https://example.com/jobs/local-013",
+    "source": "local"
+  },
+  {
+    "id": "local-014",
+    "title": "Junior Data Scientist",
+    "company": "Nimbus AI",
+    "location": "New York, USA",
+    "remote": false,
+    "employment_type": "Full-time",
+    "date_posted": "2026-10-24",
+    "description": "Nimbus AI is hiring a Junior Data Scientist. You will design, build and operate production systems with sql, python, scikit-learn and statistics. We value clear communication, ownership and pragmatic engineering. Collaborate with product, design and data teams in an agile environment.",
+    "skills": [
+      "sql",
+      "python",
+      "scikit-learn",
+      "statistics"
+    ],
+    "url": "https://example.com/jobs/local-014",
+    "source": "local"
+  },
+  {
+    "id": "local-015",
+    "title": "Senior Data Scientist",
+    "company": "Pixel & Pine",
+    "location": "Pune, India",
+    "remote": false,
+    "employment_type": "Full-time",
+    "date_posted": "2026-10-31",
+    "description": "Pixel & Pine is hiring a Senior Data Scientist. You will design, build and operate production systems with sql, machine learning, python and scikit-learn. We value clear communication, ownership and pragmatic engineering. Collaborate with product, design and data teams in an agile environment.",
+    "skills": [
+      "sql",
+      "machine learning",
+      "python",
+      "scikit-learn"
+    ],
+    "url": "https://example.com/jobs/local-015",
+    "source": "local"
+  },
+  {
+    "id": "local-016",
+    "title": "Senior LLM / GenAI Engineer",
+    "company": "Acme Cloud",
+    "location": "Berlin, Germany",
+    "remote": false,
+    "employment_type": "Contract",
+    "date_posted": "2026-10-16",
+    "description": "Acme Cloud is hiring a Senior LLM / GenAI Engineer. You will design, build and operate production systems with llm, python, ollama, rag and prompt engineering. We value clear communication, ownership and pragmatic engineering. Collaborate with product, design and data teams in an agile environment.",
+    "skills": [
+      "llm",
+      "python",
+      "ollama",
+      "rag",
+      "prompt engineering"
+    ],
+    "url": "https://example.com/jobs/local-016",
+    "source": "local"
+  },
+  {
+    "id": "local-017",
+    "title": "Junior LLM / GenAI Engineer",
+    "company": "Nimbus AI",
+    "location": "Berlin, Germany",
+    "remote": false,
+    "employment_type": "Part-time",
+    "date_posted": "2026-10-07",
+    "description": "Nimbus AI is hiring a Junior LLM / GenAI Engineer. You will design, build and operate production systems with llm, langchain, ollama and prompt engineering. We value clear communication, ownership and pragmatic engineering. Collaborate with product, design and data teams in an agile environment.",
+    "skills": [
+      "llm",
+      "langchain",
+      "ollama",
+      "prompt engineering"
+    ],
+    "url": "https://example.com/jobs/local-017",
+    "source": "local"
+  },
+  {
+    "id": "local-018",
+    "title": "LLM / GenAI Engineer",
+    "company": "Nimbus AI",
+    "location": "Remote - Europe",
+    "remote": true,
+    "employment_type": "Full-time",
+    "date_posted": "2026-11-03",
+    "description": "Nimbus AI is hiring a LLM / GenAI Engineer. You will design, build and operate production systems with ollama, llm, rag, prompt engineering, langchain and python. We value clear communication, ownership and pragmatic engineering. Collaborate with product, design and data teams in an agile environment.",
+    "skills": [
+      "ollama",
+      "llm",
+      "rag",
+      "prompt engineering",
+      "langchain",
+      "python"
+    ],
+    "url": "https://example.com/jobs/local-018",
+    "source": "local"
+  },
+  {
+    "id": "local-019",
+    "title": "Frontend Engineer",
+    "company": "BlueOrbit",
+    "location": "Bengaluru, India",
+    "remote": false,
+    "employment_type": "Full-time",
+    "date_posted": "2026-12-01",
+    "description": "BlueOrbit is hiring a Frontend Engineer. You will design, build and operate production systems with react, javascript, typescript and redux. We value clear communication, ownership and pragmatic engineering. Collaborate with product, design and data teams in an agile environment.",
+    "skills": [
+      "react",
+      "javascript",
+      "typescript",
+      "redux"
+    ],
+    "url": "https://example.com/jobs/local-019",
+    "source": "local"
+  },
+  {
+    "id": "local-020",
+    "title": "Frontend Engineer",
+    "company": "BlueOrbit",
+    "location": "London, UK",
+    "remote": false,
+    "employment_type": "Contract",
+    "date_posted": "2026-11-14",
+    "description": "BlueOrbit is hiring a Frontend Engineer. You will design, build and operate production systems with javascript, react, redux and css. We value clear communication, ownership and pragmatic engineering. Collaborate with product, design and data teams in an agile environment.",
+    "skills": [
+      "javascript",
+      "react",
+      "redux",
+      "css"
+    ],
+    "url": "https://example.com/jobs/local-020",
+    "source": "local"
+  },
+  {
+    "id": "local-021",
+    "title": "Junior Frontend Engineer",
+    "company": "Vertex Dynamics",
+    "location": "Bengaluru, India",
+    "remote": false,
+    "employment_type": "Contract",
+    "date_posted": "2026-10-11",
+    "description": "Vertex Dynamics is hiring a Junior Frontend Engineer. You will design, build and operate production systems with redux, css, html and javascript. We value clear communication, ownership and pragmatic engineering. Collaborate with product, design and data teams in an agile environment.",
+    "skills": [
+      "redux",
+      "css",
+      "html",
+      "javascript"
+    ],
+    "url": "https://example.com/jobs/local-021",
+    "source": "local"
+  },
+  {
+    "id": "local-022",
+    "title": "Angular Developer",
+    "company": "Lumen Analytics",
+    "location": "Bengaluru, India",
+    "remote": false,
+    "employment_type": "Contract",
+    "date_posted": null,
+    "description": "Lumen Analytics is hiring a Angular Developer. You will design, build and operate production systems with jest, html, rxjs and typescript. We value clear communication, ownership and pragmatic engineering. Collaborate with product, design and data teams in an agile environment.",
+    "skills": [
+      "jest",
+      "html",
+      "rxjs",
+      "typescript"
+    ],
+    "url": "https://example.com/jobs/local-022",
+    "source": "local"
+  },
+  {
+    "id": "local-023",
+    "title": "Angular Developer",
+    "company": "BlueOrbit",
+    "location": "London, UK",
+    "remote": false,
+    "employment_type": "Part-time",
+    "date_posted": "2026-11-19",
+    "description": "BlueOrbit is hiring a Angular Developer. You will design, build and operate production systems with html, rxjs, angular and jest. We value clear communication, ownership and pragmatic engineering. Collaborate with product, design and data teams in an agile environment.",
+    "skills": [
+      "html",
+      "rxjs",
+      "angular",
+      "jest"
+    ],
+    "url": "https://example.com/jobs/local-023",
+    "source": "local"
+  },
+  {
+    "id": "local-024",
+    "title": "Angular Developer",
+    "company": "Vertex Dynamics",
+    "location": "Toronto, Canada",
+    "remote": false,
+    "employment_type": "Part-time",
+    "date_posted": "2026-10-11",
+    "description": "Vertex Dynamics is hiring a Angular Developer. You will design, build and operate production systems with typescript, rxjs, html, angular and css. We value clear communication, ownership and pragmatic engineering. Collaborate with product, design and data teams in an agile environment.",
+    "skills": [
+      "typescript",
+      "rxjs",
+      "html",
+      "angular",
+      "css"
+    ],
+    "url": "https://example.com/jobs/local-024",
+    "source": "local"
+  },
+  {
+    "id": "local-025",
+    "title": "Full Stack Engineer",
+    "company": "Vertex Dynamics",
+    "location": "Berlin, Germany",
+    "remote": false,
+    "employment_type": "Full-time",
+    "date_posted": "2026-11-01",
+    "description": "Vertex Dynamics is hiring a Full Stack Engineer. You will design, build and operate production systems with graphql, typescript, docker, postgresql, node.js and react. We value clear communication, ownership and pragmatic engineering. Collaborate with product, design and data teams in an agile environment.",
+    "skills": [
+      "graphql",
+      "typescript",
+      "docker",
+      "postgresql",
+      "node.js",
+      "react"
+    ],
+    "url": "https://example.com/jobs/local-025",
+    "source": "local"
+  },
+  {
+    "id": "local-026",
+    "title": "Full Stack Engineer",
+    "company": "Vertex Dynamics",
+    "location": "Remote - Europe",
+    "remote": true,
+    "employment_type": "Contract",
+    "date_posted": "2026-11-13",
+    "description": "Vertex Dynamics is hiring a Full Stack Engineer. You will design, build and operate production systems with postgresql, typescript, docker and react. We value clear communication, ownership and pragmatic engineering. Collaborate with product, design and data teams in an agile environment.",
+    "skills": [
+      "postgresql",
+      "typescript",
+      "docker",
+      "react"
+    ],
+    "url": "https://example.com/jobs/local-026",
+    "source": "local"
+  },
+  {
+    "id": "local-027",
+    "title": "Lead Full Stack Engineer",
+    "company": "Foundry9",
+    "location": "Remote - US",
+    "remote": true,
+    "employment_type": "Part-time",
+    "date_posted": "2026-10-15",
+    "description": "Foundry9 is hiring a Lead Full Stack Engineer. You will design, build and operate production systems with react, node.js, docker and typescript. We value clear communication, ownership and pragmatic engineering. Collaborate with product, design and data teams in an agile environment.",
+    "skills": [
+      "react",
+      "node.js",
+      "docker",
+      "typescript"
+    ],
+    "url": "https://example.com/jobs/local-027",
+    "source": "local"
+  },
+  {
+    "id": "local-028",
+    "title": "Senior Java Backend Developer",
+    "company": "Nimbus AI",
+    "location": "London, UK",
+    "remote": false,
+    "employment_type": "Full-time",
+    "date_posted": "2026-11-21",
+    "description": "Nimbus AI is hiring a Senior Java Backend Developer. You will design, build and operate production systems with java, mysql, kafka and microservices. We value clear communication, ownership and pragmatic engineering. Collaborate with product, design and data teams in an agile environment.",
+    "skills": [
+      "java",
+      "mysql",
+      "kafka",
+      "microservices"
+    ],
+    "url": "https://example.com/jobs/local-028",
+    "source": "local"
+  },
+  {
+    "id": "local-029",
+    "title": "Java Backend Developer",
+    "company": "BlueOrbit",
+    "location": "Remote - US",
+    "remote": true,
+    "employment_type": "Full-time",
+    "date_posted": "2026-11-06",
+    "description": "BlueOrbit is hiring a Java Backend Developer. You will design, build and operate production systems with java, mysql, kubernetes and microservices. We value clear communication, ownership and pragmatic engineering. Collaborate with product, design and data teams in an agile environment.",
+    "skills": [
+      "java",
+      "mysql",
+      "kubernetes",
+      "microservices"
+    ],
+    "url": "https://example.com/jobs/local-029",
+    "source": "local"
+  },
+  {
+    "id": "local-030",
+    "title": "Java Backend Developer",
+    "company": "BlueOrbit",
+    "location": "Amsterdam, Netherlands",
+    "remote": false,
+    "employment_type": "Full-time",
+    "date_posted": "2026-10-20",
+    "description": "BlueOrbit is hiring a Java Backend Developer. You will design, build and operate production systems with mysql, java, kubernetes, spring boot, microservices and kafka. We value clear communication, ownership and pragmatic engineering. Collaborate with product, design and data teams in an agile environment.",
+    "skills": [
+      "mysql",
+      "java",
+      "kubernetes",
+      "spring boot",
+      "microservices",
+      "kafka"
+    ],
+    "url": "https://example.com/jobs/local-030",
+    "source": "local"
+  },
+  {
+    "id": "local-031",
+    "title": "Senior DevOps Engineer",
+    "company": "Northwind Labs",
+    "location": "Bengaluru, India",
+    "remote": false,
+    "employment_type": "Part-time",
+    "date_posted": "2026-11-02",
+    "description": "Northwind Labs is hiring a Senior DevOps Engineer. You will design, build and operate production systems with terraform, aws, jenkins, prometheus and kubernetes. We value clear communication, ownership and pragmatic engineering. Collaborate with product, design and data teams in an agile environment.",
+    "skills": [
+      "terraform",
+      "aws",
+      "jenkins",
+      "prometheus",
+      "kubernetes"
+    ],
+    "url": "https://example.com/jobs/local-031",
+    "source": "local"
+  },
+  {
+    "id": "local-032",
+    "title": "DevOps Engineer",
+    "company": "Pixel & Pine",
+    "location": "Amsterdam, Netherlands",
+    "remote": false,
+    "employment_type": "Full-time",
+    "date_posted": "2026-10-06",
+    "description": "Pixel & Pine is hiring a DevOps Engineer. You will design, build and operate production systems with linux, terraform, aws and kubernetes. We value clear communication, ownership and pragmatic engineering. Collaborate with product, design and data teams in an agile environment.",
+    "skills": [
+      "linux",
+      "terraform",
+      "aws",
+      "kubernetes"
+    ],
+    "url": "https://example.com/jobs/local-032",
+    "source": "local"
+  },
+  {
+    "id": "local-033",
+    "title": "Senior DevOps Engineer",
+    "company": "GreenLeaf Tech",
+    "location": "Bengaluru, India",
+    "remote": false,
+    "employment_type": "Part-time",
+    "date_posted": null,
+    "description": "GreenLeaf Tech is hiring a Senior DevOps Engineer. You will design, build and operate production systems with terraform, jenkins, aws, linux and kubernetes. We value clear communication, ownership and pragmatic engineering. Collaborate with product, design and data teams in an agile environment.",
+    "skills": [
+      "terraform",
+      "jenkins",
+      "aws",
+      "linux",
+      "kubernetes"
+    ],
+    "url": "https://example.com/jobs/local-033",
+    "source": "local"
+  },
+  {
+    "id": "local-034",
+    "title": "Site Reliability Engineer",
+    "company": "Nimbus AI",
+    "location": "New York, USA",
+    "remote": false,
+    "employment_type": "Full-time",
+    "date_posted": "2026-11-22",
+    "description": "Nimbus AI is hiring a Site Reliability Engineer. You will design, build and operate production systems with python, kubernetes, grafana and sre. We value clear communication, ownership and pragmatic engineering. Collaborate with product, design and data teams in an agile environment.",
+    "skills": [
+      "python",
+      "kubernetes",
+      "grafana",
+      "sre"
+    ],
+    "url": "https://example.com/jobs/local-034",
+    "source": "local"
+  },
+  {
+    "id": "local-035",
+    "title": "Junior Site Reliability Engineer",
+    "company": "GreenLeaf Tech",
+    "location": "New York, USA",
+    "remote": false,
+    "employment_type": "Full-time",
+    "date_posted": "2026-10-08",
+    "description": "GreenLeaf Tech is hiring a Junior Site Reliability Engineer. You will design, build and operate production systems with sre, python, linux and grafana. We value clear communication, ownership and pragmatic engineering. Collaborate with product, design and data teams in an agile environment.",
+    "skills": [
+      "sre",
+      "python",
+      "linux",
+      "grafana"
+    ],
+    "url": "https://example.com/jobs/local-035",
+    "source": "local"
+  },
+  {
+    "id": "local-036",
+    "title": "Lead Site Reliability Engineer",
+    "company": "Northwind Labs",
+    "location": "Remote - US",
+    "remote": true,
+    "employment_type": "Full-time",
+    "date_posted": "2026-11-10",
+    "description": "Northwind Labs is hiring a Lead Site Reliability Engineer. You will design, build and operate production systems with kubernetes, sre, prometheus, linux and grafana. We value clear communication, ownership and pragmatic engineering. Collaborate with product, design and data teams in an agile environment.",
+    "skills": [
+      "kubernetes",
+      "sre",
+      "prometheus",
+      "linux",
+      "grafana"
+    ],
+    "url": "https://example.com/jobs/local-036",
+    "source": "local"
+  },
+  {
+    "id": "local-037",
+    "title": "QA Automation Engineer",
+    "company": "Acme Cloud",
+    "location": "New York, USA",
+    "remote": false,
+    "employment_type": "Full-time",
+    "date_posted": "2026-10-02",
+    "description": "Acme Cloud is hiring a QA Automation Engineer. You will design, build and operate production systems with cypress, ci/cd, python, test automation, selenium and pytest. We value clear communication, ownership and pragmatic engineering. Collaborate with product, design and data teams in an agile environment.",
+    "skills": [
+      "cypress",
+      "ci/cd",
+      "python",
+      "test automation",
+      "selenium",
+      "pytest"
+    ],
+    "url": "https://example.com/jobs/local-037",
+    "source": "local"
+  },
+  {
+    "id": "local-038",
+    "title": "QA Automation Engineer",
+    "company": "Northwind Labs",
+    "location": "Remote - US",
+    "remote": true,
+    "employment_type": "Full-time",
+    "date_posted": "2026-11-12",
+    "description": "Northwind Labs is hiring a QA Automation Engineer. You will design, build and operate production systems with ci/cd, python, pytest, cypress and selenium. We value clear communication, ownership and pragmatic engineering. Collaborate with product, design and data teams in an agile environment.",
+    "skills": [
+      "ci/cd",
+      "python",
+      "pytest",
+      "cypress",
+      "selenium"
+    ],
+    "url": "https://example.com/jobs/local-038",
+    "source": "local"
+  },
+  {
+    "id": "local-039",
+    "title": "Senior QA Automation Engineer",
+    "company": "Nimbus AI",
+    "location": "London, UK",
+    "remote": false,
+    "employment_type": "Contract",
+    "date_posted": "2026-10-06",
+    "description": "Nimbus AI is hiring a Senior QA Automation Engineer. You will design, build and operate production systems with python, pytest, selenium and ci/cd. We value clear communication, ownership and pragmatic engineering. Collaborate with product, design and data teams in an agile environment.",
+    "skills": [
+      "python",
+      "pytest",
+      "selenium",
+      "ci/cd"
+    ],
+    "url": "https://example.com/jobs/local-039",
+    "source": "local"
+  },
+  {
+    "id": "local-040",
+    "title": "Cloud Architect",
+    "company": "Helix Systems",
+    "location": "Amsterdam, Netherlands",
+    "remote": false,
+    "employment_type": "Full-time",
+    "date_posted": "2026-10-15",
+    "description": "Helix Systems is hiring a Cloud Architect. You will design, build and operate production systems with azure, security, system design and aws. We value clear communication, ownership and pragmatic engineering. Collaborate with product, design and data teams in an agile environment.",
+    "skills": [
+      "azure",
+      "security",
+      "system design",
+      "aws"
+    ],
+    "url": "https://example.com/jobs/local-040",
+    "source": "local"
+  },
+  {
+    "id": "local-041",
+    "title": "Cloud Architect",
+    "company": "BlueOrbit",
+    "location": "Remote - Europe",
+    "remote": true,
+    "employment_type": "Contract",
+    "date_posted": "2026-11-19",
+    "description": "BlueOrbit is hiring a Cloud Architect. You will design, build and operate production systems with azure, aws, system design, microservices and security. We value clear communication, ownership and pragmatic engineering. Collaborate with product, design and data teams in an agile environment.",
+    "skills": [
+      "azure",
+      "aws",
+      "system design",
+      "microservices",
+      "security"
+    ],
+    "url": "https://example.com/jobs/local-041",
+    "source": "local"
+  },
+  {
+    "id": "local-042",
+    "title": "Senior Cloud Architect",
+    "company": "Pixel & Pine",
+    "location": "Remote - Worldwide",
+    "remote": true,
+    "employment_type": "Full-time",
+    "date_posted": "2026-11-14",
+    "description": "Pixel & Pine is hiring a Senior Cloud Architect. You will design, build and operate production systems with azure, aws, security and system design. We value clear communication, ownership and pragmatic engineering. Collaborate with product, design and data teams in an agile environment.",
+    "skills": [
+      "azure",
+      "aws",
+      "security",
+      "system design"
+    ],
+    "url": "https://example.com/jobs/local-042",
+    "source": "local"
+  },
+  {
+    "id": "local-043",
+    "title": "Senior Mobile Developer (Android)",
+    "company": "Helix Systems",
+    "location": "New York, USA",
+    "remote": false,
+    "employment_type": "Full-time",
+    "date_posted": "2026-10-25",
+    "description": "Helix Systems is hiring a Senior Mobile Developer (Android). You will design, build and operate production systems with ci/cd, jest, rest, kotlin, agile and android. We value clear communication, ownership and pragmatic engineering. Collaborate with product, design and data teams in an agile environment.",
+    "skills": [
+      "ci/cd",
+      "jest",
+      "rest",
+      "kotlin",
+      "agile",
+      "android"
+    ],
+    "url": "https://example.com/jobs/local-043",
+    "source": "local"
+  },
+  {
+    "id": "local-044",
+    "title": "Mobile Developer (Android)",
+    "company": "Foundry9",
+    "location": "London, UK",
+    "remote": false,
+    "employment_type": "Full-time",
+    "date_posted": null,
+    "description": "Foundry9 is hiring a Mobile Developer (Android). You will design, build and operate production systems with jest, rest, ci/cd, android, kotlin and agile. We value clear communication, ownership and pragmatic engineering. Collaborate with product, design and data teams in an agile environment.",
+    "skills": [
+      "jest",
+      "rest",
+      "ci/cd",
+      "android",
+      "kotlin",
+      "agile"
+    ],
+    "url": "https://example.com/jobs/local-044",
+    "source": "local"
+  },
+  {
+    "id": "local-045",
+    "title": "Mobile Developer (Android)",
+    "company": "GreenLeaf Tech",
+    "location": "New York, USA",
+    "remote": false,
+    "employment_type": "Full-time",
+    "date_posted": "2026-10-04",
+    "description": "GreenLeaf Tech is hiring a Mobile Developer (Android). You will design, build and operate production systems with jest, kotlin, android, agile, rest and ci/cd. We value clear communication, ownership and pragmatic engineering. Collaborate with product, design and data teams in an agile environment.",
+    "skills": [
+      "jest",
+      "kotlin",
+      "android",
+      "agile",
+      "rest",
+      "ci/cd"
+    ],
+    "url": "https://example.com/jobs/local-045",
+    "source": "local"
+  },
+  {
+    "id": "local-046",
+    "title": "Senior Golang Developer",
+    "company": "Lumen Analytics",
+    "location": "Amsterdam, Netherlands",
+    "remote": false,
+    "employment_type": "Full-time",
+    "date_posted": "2026-10-18",
+    "description": "Lumen Analytics is hiring a Senior Golang Developer. You will design, build and operate production systems with golang, kubernetes, microservices, postgresql, grpc and docker. We value clear communication, ownership and pragmatic engineering. Collaborate with product, design and data teams in an agile environment.",
+    "skills": [
+      "golang",
+      "kubernetes",
+      "microservices",
+      "postgresql",
+      "grpc",
+      "docker"
+    ],
+    "url": "https://example.com/jobs/local-046",
+    "source": "local"
+  },
+  {
+    "id": "local-047",
+    "title": "Golang Developer",
+    "company": "Foundry9",
+    "location": "Remote - US",
+    "remote": true,
+    "employment_type": "Contract",
+    "date_posted": "2026-11-12",
+    "description": "Foundry9 is hiring a Golang Developer. You will design, build and operate production systems with postgresql, docker, grpc and kubernetes. We value clear communication, ownership and pragmatic engineering. Collaborate with product, design and data teams in an agile environment.",
+    "skills": [
+      "postgresql",
+      "docker",
+      "grpc",
+      "kubernetes"
+    ],
+    "url": "https://example.com/jobs/local-047",
+    "source": "local"
+  },
+  {
+    "id": "local-048",
+    "title": "Golang Developer",
+    "company": "Vertex Dynamics",
+    "location": "Remote - US",
+    "remote": true,
+    "employment_type": "Contract",
+    "date_posted": "2026-11-03",
+    "description": "Vertex Dynamics is hiring a Golang Developer. You will design, build and operate production systems with kubernetes, grpc, postgresql, docker and microservices. We value clear communication, ownership and pragmatic engineering. Collaborate with product, design and data teams in an agile environment.",
+    "skills": [
+      "kubernetes",
+      "grpc",
+      "postgresql",
+      "docker",
+      "microservices"
+    ],
+    "url": "https://example.com/jobs/local-048",
+    "source": "local"
+  },
+  {
+    "id": "local-049",
+    "title": "Junior Security Engineer",
+    "company": "Acme Cloud",
+    "location": "Bengaluru, India",
+    "remote": false,
+    "employment_type": "Full-time",
+    "date_posted": "2026-10-10",
+    "description": "Acme Cloud is hiring a Junior Security Engineer. You will design, build and operate production systems with linux, owasp, security, aws and oauth. We value clear communication, ownership and pragmatic engineering. Collaborate with product, design and data teams in an agile environment.",
+    "skills": [
+      "linux",
+      "owasp",
+      "security",
+      "aws",
+      "oauth"
+    ],
+    "url": "https://example.com/jobs/local-049",
+    "source": "local"
+  },
+  {
+    "id": "local-050",
+    "title": "Security Engineer",
+    "company": "Vertex Dynamics",
+    "location": "New York, USA",
+    "remote": false,
+    "employment_type": "Full-time",
+    "date_posted": "2026-10-23",
+    "description": "Vertex Dynamics is hiring a Security Engineer. You will design, build and operate production systems with owasp, security, aws and python. We value clear communication, ownership and pragmatic engineering. Collaborate with product, design and data teams in an agile environment.",
+    "skills": [
+      "owasp",
+      "security",
+      "aws",
+      "python"
+    ],
+    "url": "https://example.com/jobs/local-050",
+    "source": "local"
+  },
+  {
+    "id": "local-051",
+    "title": "Lead Security Engineer",
+    "company": "Helix Systems",
+    "location": "Toronto, Canada",
+    "remote": false,
+    "employment_type": "Full-time",
+    "date_posted": "2026-10-21",
+    "description": "Helix Systems is hiring a Lead Security Engineer. You will design, build and operate production systems with aws, owasp, python, linux, oauth and security. We value clear communication, ownership and pragmatic engineering. Collaborate with product, design and data teams in an agile environment.",
+    "skills": [
+      "aws",
+      "owasp",
+      "python",
+      "linux",
+      "oauth",
+      "security"
+    ],
+    "url": "https://example.com/jobs/local-051",
+    "source": "local"
+  },
+  {
+    "id": "local-052",
+    "title": "Lead Product Manager",
+    "company": "Nimbus AI",
+    "location": "Berlin, Germany",
+    "remote": false,
+    "employment_type": "Full-time",
+    "date_posted": "2026-11-16",
+    "description": "Nimbus AI is hiring a Lead Product Manager. You will design, build and operate production systems with agile, sql, stakeholder management and product management. We value clear communication, ownership and pragmatic engineering. Collaborate with product, design and data teams in an agile environment.",
+    "skills": [
+      "agile",
+      "sql",
+      "stakeholder management",
+      "product management"
+    ],
+    "url": "https://example.com/jobs/local-052",
+    "source": "local"
+  },
+  {
+    "id": "local-053",
+    "title": "Product Manager",
+    "company": "Nimbus AI",
+    "location": "Toronto, Canada",
+    "remote": false,
+    "employment_type": "Full-time",
+    "date_posted": "2026-11-03",
+    "description": "Nimbus AI is hiring a Product Manager. You will design, build and operate production systems with a/b testing, sql, jira, agile and stakeholder management. We value clear communication, ownership and pragmatic engineering. Collaborate with product, design and data teams in an agile environment.",
+    "skills": [
+      "a/b testing",
+      "sql",
+      "jira",
+      "agile",
+      "stakeholder management"
+    ],
+    "url": "https://example.com/jobs/local-053",
+    "source": "local"
+  },
+  {
+    "id": "local-054",
+    "title": "Lead Product Manager",
+    "company": "Quanta Works",
+    "location": "Toronto, Canada",
+    "remote": false,
+    "employment_type": "Full-time",
+    "date_posted": "2026-11-03",
+    "description": "Quanta Works is hiring a Lead Product Manager. You will design, build and operate production systems with agile, jira, stakeholder management, sql and product management. We value clear communication, ownership and pragmatic engineering. Collaborate with product, design and data teams in an agile environment.",
+    "skills": [
+      "agile",
+      "jira",
+      "stakeholder management",
+      "sql",
+      "product management"
+    ],
+    "url": "https://example.com/jobs/local-054",
+    "source": "local"
+  },
+  {
+    "id": "local-055",
+    "title": "UX Designer",
+    "company": "BlueOrbit",
+    "location": "New York, USA",
+    "remote": false,
+    "employment_type": "Contract",
+    "date_posted": null,
+    "description": "BlueOrbit is hiring a UX Designer. You will design, build and operate production systems with html, design, figma, css and agile. We value clear communication, ownership and pragmatic engineering. Collaborate with product, design and data teams in an agile environment.",
+    "skills": [
+      "html",
+      "design",
+      "figma",
+      "css",
+      "agile"
+    ],
+    "url": "https://example.com/jobs/local-055",
+    "source": "local"
+  },
+  {
+    "id": "local-056",
+    "title": "UX Designer",
+    "company": "Vertex Dynamics",
+    "location": "Pune, India",
+    "remote": false,
+    "employment_type": "Full-time",
+    "date_posted": "2026-11-05",
+    "description": "Vertex Dynamics is hiring a UX Designer. You will design, build and operate production systems with css, design, html and agile. We value clear communication, ownership and pragmatic engineering. Collaborate with product, design and data teams in an agile environment.",
+    "skills": [
+      "css",
+      "design",
+      "html",
+      "agile"
+    ],
+    "url": "https://example.com/jobs/local-056",
+    "source": "local"
+  },
+  {
+    "id": "local-057",
+    "title": "Lead UX Designer",
+    "company": "Pixel & Pine",
+    "location": "Bengaluru, India",
+    "remote": false,
+    "employment_type": "Contract",
+    "date_posted": "2026-11-12",
+    "description": "Pixel & Pine is hiring a Lead UX Designer. You will design, build and operate production systems with agile, figma, css, accessibility and design. We value clear communication, ownership and pragmatic engineering. Collaborate with product, design and data teams in an agile environment.",
+    "skills": [
+      "agile",
+      "figma",
+      "css",
+      "accessibility",
+      "design"
+    ],
+    "url": "https://example.com/jobs/local-057",
+    "source": "local"
+  },
+  {
+    "id": "local-058",
+    "title": "Junior Data Analyst",
+    "company": "Lumen Analytics",
+    "location": "Remote - Europe",
+    "remote": true,
+    "employment_type": "Full-time",
+    "date_posted": "2026-10-31",
+    "description": "Lumen Analytics is hiring a Junior Data Analyst. You will design, build and operate production systems with data analysis, statistics, tableau, power bi, sql and excel. We value clear communication, ownership and pragmatic engineering. Collaborate with product, design and data teams in an agile environment.",
+    "skills": [
+      "data analysis",
+      "statistics",
+      "tableau",
+      "power bi",
+      "sql",
+      "excel"
+    ],
+    "url": "https://example.com/jobs/local-058",
+    "source": "local"
+  },
+  {
+    "id": "local-059",
+    "title": "Senior Data Analyst",
+    "company": "Lumen Analytics",
+    "location": "Remote - Europe",
+    "remote": true,
+    "employment_type": "Part-time",
+    "date_posted": "2026-10-25",
+    "description": "Lumen Analytics is hiring a Senior Data Analyst. You will design, build and operate production systems with data analysis, power bi, tableau, statistics, sql and excel. We value clear communication, ownership and pragmatic engineering. Collaborate with product, design and data teams in an agile environment.",
+    "skills": [
+      "data analysis",
+      "power bi",
+      "tableau",
+      "statistics",
+      "sql",
+      "excel"
+    ],
+    "url": "https://example.com/jobs/local-059",
+    "source": "local"
+  },
+  {
+    "id": "local-060",
+    "title": "Data Analyst",
+    "company": "Lumen Analytics",
+    "location": "London, UK",
+    "remote": false,
+    "employment_type": "Full-time",
+    "date_posted": "2026-11-11",
+    "description": "Lumen Analytics is hiring a Data Analyst. You will design, build and operate production systems with power bi, tableau, data analysis, sql, excel and statistics. We value clear communication, ownership and pragmatic engineering. Collaborate with product, design and data teams in an agile environment.",
+    "skills": [
+      "power bi",
+      "tableau",
+      "data analysis",
+      "sql",
+      "excel",
+      "statistics"
+    ],
+    "url": "https://example.com/jobs/local-060",
+    "source": "local"
+  }
+]
